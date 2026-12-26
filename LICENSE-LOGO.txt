@@ -1,0 +1,28 @@
+LOGO AND ICON LICENSE
+
+Copyright (c) 2026 Luka Lukšić. All rights reserved.
+
+The application names, logos and icons in this project are the original work of
+Luka Lukšić. They are NOT covered by the open-source license that applies to the
+source code, if there is one.
+
+You may show the logos unmodified when writing about or linking to the application.
+You may not modify them, sell them, or use them as the logo or icon of another
+product or service without written permission.
+
+Permission requests: luksa.raw@gmail.com
+
+--------------------------------------------------------------------------------
+
+LICENCA ZA LOGOTIPE I IKONE
+
+© 2026. Luka Lukšić. Sva prava pridržana.
+
+Nazivi, logotipi i ikone aplikacija u ovom projektu autorsko su djelo Luke Lukšića.
+Na njih se NE odnosi licenca otvorenog koda koja vrijedi za izvorni kod, ako postoji.
+
+Logotipe je dopušteno prikazati neizmijenjene u tekstu o aplikaciji ili uz poveznicu
+na nju. Bez pisanog dopuštenja nije ih dopušteno mijenjati, prodavati ni koristiti
+kao logotip ili ikonu drugog proizvoda ili usluge.
+
+Upiti za dopuštenje: luksa.raw@gmail.com

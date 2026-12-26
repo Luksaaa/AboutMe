@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luka Lukšić</title>
+<meta name="description" content="Luka Lukšić, junior software developer. Mobilne aplikacije, igre i Windows alati: Flutter, Kotlin, C++, C#, Python.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d3d3d1' d='M0 0h32v32H0z'/%3E%3Cpath d='M9 5h6v16h9v6H9z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:League;src:url(assets/league-latin-ext.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F;font-display:swap}
+@font-face{font-family:League;src:url(assets/league-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2122;font-display:swap}
+@font-face{font-family:Archivo;font-weight:400 800;src:url(assets/archivo-latin-ext.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F;font-display:swap}
+@font-face{font-family:Archivo;font-weight:400 800;src:url(assets/archivo-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2122;font-display:swap}
+:root{color-scheme:light;--bg:#d3d3d1;--ink:#111;--pale:#e9e9e7;--hair:1px solid rgb(17 17 17/.45);--hairl:1px solid rgb(233 233 231/.4);--gut:max(1.8vw,16px);--disp:League,Impact,"Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+html[lang=hr] [data-l=en],html[lang=en] [data-l=hr]{display:none!important}
+img,svg{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+h2{font:400 clamp(84px,17vw,280px)/.95 var(--disp);text-transform:uppercase;padding:clamp(48px,7vw,120px) var(--gut) clamp(16px,2vw,32px)}
+h3{font:400 clamp(44px,4.6vw,72px)/1 var(--disp);text-transform:uppercase}
+.sm,.hero nav,.under,.base,.btn,dt,.tech,.links{font-size:14px;line-height:1.4;font-weight:500;text-transform:uppercase}
+
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;background:url(assets/cloth.webp) center/cover}
+.ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ink text{font:400 100px var(--disp)}
+.hero>*:not(.ink){position:relative}
+.cols{display:grid;grid-template-columns:.86fr minmax(0,1fr) 1.06fr;gap:0 clamp(12px,1.2vw,20px);padding-inline:var(--gut)}
+.top{padding-top:18px}
+.top nav{grid-column:3;display:flex;justify-content:space-between;gap:20px}
+.top a,.top button{display:inline-block;padding:5px 0;font:inherit;text-transform:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none}
+.top a:hover,.top button:hover,.top button[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px}
+.top button{min-width:32px}
+.top .sm{padding-top:5px}
+h1{margin:auto 0 0;padding-top:clamp(84px,8.6vw,170px)}
+.fig{position:relative;aspect-ratio:1;background:url(assets/figure.webp) center/cover}
+.fig svg{width:100%;height:100%}
+.fig a{position:absolute;translate:-50% -50%;padding:12px 8px;font:500 14px/1 Archivo,Arial,sans-serif;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.fig a:hover{text-decoration:underline}
+.under{padding-block:16px 34px;margin-bottom:auto}
+.under div{grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.under p+p{text-align:right}
+.base{border-top:var(--hair);padding-block:16px}
+.base div{display:flex;justify-content:space-between;gap:16px}
+.base p:last-child{text-align:right}
+
+.about{display:grid;grid-template-columns:1.25fr 1fr}
+.about h2{grid-column:1/-1}
+.txt{padding:12px var(--gut) clamp(48px,6vw,96px);font-size:clamp(21px,2.1vw,32px);line-height:1.32;letter-spacing:-.01em}
+.txt p:first-child{font-size:clamp(27px,3vw,48px);line-height:1.14;letter-spacing:-.025em;font-weight:500;max-width:21em}
+.txt p+p{margin-top:1.2em;font-size:clamp(18px,1.35vw,22px);line-height:1.45;letter-spacing:0;max-width:34em}
+dl{padding:12px var(--gut) 48px 0}
+dl div{display:grid;grid-template-columns:9em 1fr;gap:12px;padding:15px 0;border-top:var(--hair);align-items:baseline}
+dl div:last-child{border-bottom:var(--hair)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:1px solid currentColor;background:none;color:inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--pale);color:var(--ink)}
+.score .btn:hover{background:var(--ink);color:var(--pale)}
+.tempo{background:#1a1a1a url(assets/cloth-dark.webp) center/cover;color:var(--pale);display:grid;grid-template-columns:1fr minmax(0,1.25fr);align-items:center;gap:clamp(24px,4vw,72px);padding:clamp(40px,6vw,110px) var(--gut)}
+.tempo img{width:100%;max-width:480px;margin:auto}
+.tempo h3{font-size:clamp(130px,23vw,390px);line-height:.86;text-transform:none;margin-bottom:.1em}
+.tempo p{font-size:clamp(18px,1.5vw,22px);max-width:36em;margin-bottom:26px}
+
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.grid article{grid-column:span 2;padding:22px var(--gut) 40px;border-bottom:var(--hair);border-right:var(--hair);display:flex;flex-direction:column;gap:14px}
+.grid article h3{margin-bottom:.3em}
+.grid .half{grid-column:span 3}
+.grid .big{grid-column:span 6;display:grid;grid-template-columns:1fr 1fr;padding:0;gap:0}
+.big .t{padding:clamp(24px,3vw,48px) var(--gut);display:flex;flex-direction:column;gap:18px;justify-content:center}
+.big .t p{max-width:36em}
+.big h3{font-size:clamp(84px,11vw,190px)}
+.play{background:url(assets/cloth.webp) 85% 60%/220%;display:grid;grid-template-columns:1fr .5fr;gap:clamp(14px,2vw,32px);padding:clamp(16px,2.4vw,40px);align-items:center}
+#board{width:100%;aspect-ratio:1;cursor:crosshair;touch-action:manipulation}
+.seg:hover{fill:#8b8b89}
+.score{display:grid;grid-template-columns:auto 1fr auto;border:var(--hair);align-items:center;max-width:520px}
+.score output{font:400 52px/1 var(--disp);padding:6px 16px;min-width:92px;text-align:center}
+.score p{font-size:15px;line-height:1.35}
+.score .btn{border-width:0 0 0 1px;align-self:stretch}
+.pic{width:min(200px,50%);margin-top:auto;align-self:flex-end}
+.gray{filter:grayscale(1)}
+.dark{background:#070707;color:var(--pale)}
+.dark .pic{mix-blend-mode:lighten}
+.strip{height:150px;margin-top:auto;position:relative;overflow:hidden}
+.strip img{position:absolute;top:50%;left:50%;translate:-50% -50%;height:330px;width:auto;max-width:none;transform:rotate(90deg)}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}
+.links a{padding:10px 0}
+
+.skills{background:#1a1a1a url(assets/cloth-dark.webp) 30% 70%/cover;color:var(--pale);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.skills h2{grid-column:1/-1}
+.skills div{padding:16px var(--gut) 64px;border-top:var(--hairl)}
+.skills h3{font:500 14px/1.4 Archivo,Arial,sans-serif;margin-bottom:18px}
+.skills li{font:400 clamp(32px,3.1vw,50px)/1.1 var(--disp)}
+
+.rows{border-top:var(--hair)}
+.rows li{display:grid;grid-template-columns:1.25fr 1fr;gap:6px 28px;padding:20px var(--gut);border-bottom:var(--hair);align-items:baseline}
+.rows b{font:400 clamp(32px,3vw,48px)/1.05 var(--disp)}
+.rows small{display:block;font:500 15px/1.4 Archivo,Arial,sans-serif;margin-top:6px}
+
+.ref{background:url(assets/cloth.webp) 60% 95%/170%;padding:clamp(56px,9vw,150px) var(--gut)}
+.ref blockquote{font-size:clamp(28px,4.2vw,68px);line-height:1.1;font-weight:500;letter-spacing:-.03em;max-width:22em}
+.ref figcaption{margin-top:32px;max-width:46em}
+
+.contact{background:#1a1a1a url(assets/cloth-dark.webp) center/cover;color:var(--pale);padding-bottom:28px}
+.contact .ask{font-size:clamp(20px,2.1vw,32px);line-height:1.3;padding-block:0 28px}
+.mail{display:block;margin:0 var(--gut);padding:20px 0;font:400 clamp(38px,9.4vw,168px)/1 var(--disp);text-decoration:none;border-block:var(--hairl);overflow-wrap:anywhere}
+.mail:hover{text-decoration:underline;text-decoration-thickness:3px}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;padding:24px var(--gut)}
+.contact>p{padding:12px var(--gut) 0}
+
+@media(max-width:1000px){.grid article{grid-column:span 3}.grid .big{grid-column:span 6}.skills{grid-template-columns:1fr 1fr}.fig a{font-size:13px}}
+@media(max-width:820px){
+ .hero{min-height:0;background-position:right center}.top>.sm{display:none}
+ .ref{background:#d9d9d7}
+ .cols{grid-template-columns:.86fr 1.06fr}
+ .top nav{grid-column:1/-1;grid-row:1;flex-wrap:wrap;gap:0 18px;margin-bottom:10px}.top a,.top button{padding:9px 0}
+ h1{padding-top:15vw;gap:14px 5vw!important}.w{height:clamp(160px,46vw,340px)}.fig{grid-column:1/-1;grid-row:2}
+ .under div{grid-column:1/-1}.base>p{display:none}.base div{grid-column:1/-1}
+ .about,.tempo{grid-template-columns:1fr}dl{padding-left:var(--gut)}
+ .tempo img{max-width:220px;margin:0}
+ .rows li{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .grid article,.grid .half{grid-column:1/-1;border-right:0}.grid .big{grid-template-columns:1fr}
+ .skills div{padding-bottom:36px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="top">
+ <svg class="ink" aria-hidden="true"><defs><clipPath id="ime"><text>LUKA</text><text>LUKŠIĆ</text></clipPath></defs><image href="assets/cloth-ink.webp" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" clip-path="url(#ime)"/></svg>
+ <header class="cols top">
+  <p class="sm">Luka Lukšić</p>
+  <nav>
+   <span><a href="#omeni"><span data-l="hr">O meni</span><span data-l="en">About</span></a><br><a href="#projekti"><span data-l="hr">Projekti</span><span data-l="en">Projects</span></a></span>
+   <span><a href="#iskustvo"><span data-l="hr">Iskustvo</span><span data-l="en">Experience</span></a><br><a href="#kontakt"><span data-l="hr">Kontakt</span><span data-l="en">Contact</span></a></span>
+   <span><button id="hr" aria-pressed="true" aria-label="Hrvatski">HR</button> <button id="en" aria-pressed="false" aria-label="English">EN</button></span>
+  </nav>
+ </header>
+ <h1 class="cols" aria-label="Luka Lukšić">
+  <span class="w"></span>
+  <span class="fig"><svg viewBox="0 0 400 400" fill="none" stroke="#111" stroke-opacity=".55" aria-hidden="true"><path d="M200 0V400M0 200H400"/><ellipse cx="200" cy="133" rx="199.5" ry="132.5"/><ellipse cx="200" cy="267" rx="199.5" ry="132.5"/></svg><a href="#tempo" style="left:24%;top:23%">Android</a><a href="#gamehub" style="left:80%;top:23%">Flutter</a><a href="#impostor" style="left:14%;top:36%">Kotlin</a><a href="#shooter" style="left:87%;top:36%">C++</a><a href="#castle" style="left:14%;top:63%">Unity</a><a href="#openas" style="left:87%;top:63%">C#</a><a href="#gitsound" style="left:27%;top:84%;color:#e9e9e7">Python</a><a href="#f1" style="left:83%;top:82%">Web</a></span>
+  <span class="w"></span>
+ </h1>
+ <div class="cols under"><div>
+  <p><span data-l="hr">Radim mobilne aplikacije, igre i alate za Windows.</span><span data-l="en">I build mobile apps, games and Windows tools.</span></p>
+  <p>Junior software developer.</p>
+ </div></div>
+ <div class="cols base">
+  <p>© 2026</p>
+  <div><a target="_blank" rel="noopener" href="https://github.com/Luksaaa">GitHub</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/luka-luksic">LinkedIn</a></div>
+  <p><a data-l="hr" href="mailto:luksa.raw@gmail.com?subject=Upit%20za%20CV">Zatraži CV</a><a data-l="en" href="mailto:luksa.raw@gmail.com?subject=CV%20request">Request my CV</a></p>
+ </div>
+</section>
+
+<section class="about" id="omeni">
+ <h2><span data-l="hr">O meni</span><span data-l="en">About me</span></h2>
+ <div class="txt">
+  <p><span data-l="hr">Volim dovesti stvar do kraja: od prve ideje do aplikacije koju možeš instalirati. Tako je nastao TemPo, timer za trening koji je danas na Google Playu.</span><span data-l="en">I like to finish what I start: from the first idea to an app you can install. That is how TemPo came about, a workout timer that is now on Google Play.</span></p>
+  <p><span data-l="hr">Mobilne aplikacije radim u Flutteru i Kotlinu, a igre učim kroz C++ i Unreal Engine 5. Iza mene su i game jam s timom, nekoliko alata za Windows i video montaža.</span><span data-l="en">I build mobile apps in Flutter and Kotlin, and I am learning game development through C++ and Unreal Engine 5. I have also done a game jam with a team, several Windows tools and video editing.</span></p>
+ </div>
+ <dl>
+  <div><dt><span data-l="hr">Zvanje</span><span data-l="en">Qualification</span></dt><dd><span data-l="hr">Tehničar za računalstvo</span><span data-l="en">Computer technician</span></dd></div>
+  <div><dt><span data-l="hr">Objavljeno</span><span data-l="en">Published</span></dt><dd><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.luksa.tempo">TemPo, Google Play</a></dd></div>
+  <div><dt><span data-l="hr">Jezici</span><span data-l="en">Languages</span></dt><dd><span data-l="hr">Hrvatski (materinski), engleski (B1)</span><span data-l="en">Croatian (native), English (B1)</span></dd></div>
+  <div><dt><span data-l="hr">Životopis</span><span data-l="en">CV</span></dt><dd><a data-l="hr" href="mailto:luksa.raw@gmail.com?subject=Upit%20za%20CV">Pošalji poruku</a><a data-l="en" href="mailto:luksa.raw@gmail.com?subject=CV%20request">Send me a message</a></dd></div>
+ </dl>
+</section>
+
+<section id="projekti">
+ <h2><span data-l="hr">Projekti</span><span data-l="en">Projects</span></h2>
+ <div class="tempo" id="tempo">
+  <img src="assets/tempo.webp" alt="TemPo" width="512" height="512">
+  <div>
+   <h3>TemPo</h3>
+   <p><span data-l="hr">Intervalni timer za kalisteniku, teretanu i fokusiran rad, objavljen na Google Playu. Glasovne upute vode kroz trening, planovi se slažu od vježbi i krugova, a AI može pretvoriti tekst ili fotografiju u plan. Timer radi i bez interneta, a aplikacija je na 10 jezika.</span><span data-l="en">An interval timer for calisthenics, gym and focused work, published on Google Play. Voice cues lead the workout, plans are built from exercises and circuits, and AI can turn text or a photo into a plan. The timer works offline and the app speaks 10 languages.</span></p>
+   <a target="_blank" rel="noopener" class="btn" href="https://play.google.com/store/apps/details?id=com.luksa.tempo"><span data-l="hr">Otvori na Google Playu</span><span data-l="en">Open on Google Play</span></a>
+  </div>
+ </div>
+ <div class="grid">
+  <article class="big" id="gamehub">
+   <div class="t">
+    <h3>Game Hub</h3>
+    <p><span data-l="hr">Praćenje rezultata i grupa igrača u stvarnom vremenu. Pikado ima klikabilnu ploču, provjeru nemogućih bodova i prijedlog izlaza, a tu su i stolni tenis, biljar, šah, kartaške i vlastite igre. Grupi se pristupa kodom ili QR-om.</span><span data-l="en">Real-time scores and player groups. Darts has a clickable board, impossible-score checks and checkout suggestions, alongside table tennis, billiards, chess, card games and custom ones. Players join a group by code or QR.</span></p>
+    <p class="tech">Flutter, Dart, Firebase</p>
+    <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Game_hub">GitHub</a></div>
+    <div class="score"><output id="left">501</output><p id="say" aria-live="polite"></p><button class="btn" id="throw"><span data-l="hr">Baci</span><span data-l="en">Throw</span></button></div>
+   </div>
+   <div class="play"><svg id="board" viewBox="-200 -200 400 400" aria-hidden="true"></svg><img class="gray" src="assets/gamehub-games.webp" alt="Game Hub: popis igara / game list" width="560" height="1138"></div>
+  </article>
+  <article class="half dark" id="impostor">
+   <h3>Impostor</h3>
+   <p><span data-l="hr">Društvena igra skrivenih uloga za 2 do 16 igrača. Prvo Android aplikacija, zatim verzija za Android, iOS, web i desktop iz zajedničkog koda, s više od 1000 hrvatskih pojmova.</span><span data-l="en">A hidden-role party game for 2 to 16 players. First an Android app, then a version for Android, iOS, web and desktop from shared code, with over 1,000 Croatian entries.</span></p>
+   <p class="tech">Kotlin Multiplatform, Compose, Firebase</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/impostor-crossplatform"><span data-l="hr">Višeplatformska</span><span data-l="en">Cross-platform</span></a><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Game-Of-Impostor">Android</a></div>
+   <img class="pic" src="assets/impostor.svg" alt="" width="400" height="400">
+  </article>
+  <article class="half">
+   <h3>Boxgen</h3>
+   <p><span data-l="hr">Generator boksačkih kombinacija za trening. Četiri načina rada, od nasumičnih udaraca do taktičkih kombinacija s obranom.</span><span data-l="en">A boxing combination generator for training. Four modes, from random punches to tactical combinations with defence.</span></p>
+   <p class="tech">Flutter, Dart</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Boxgen">GitHub</a></div>
+   <img class="pic" src="assets/boxgen.webp" alt="" width="320" height="320">
+  </article>
+  <article id="castle">
+   <h3>Castle Rumble</h3>
+   <p><span data-l="hr">Timska igra za GMTK Game Jam 2023 na temu zamijenjenih uloga. Radio sam kao jedan od developera, a igra je objavljena na itch.iu.</span><span data-l="en">A team game for GMTK Game Jam 2023 on the theme of reversed roles. I was one of the developers, and the game is published on itch.io.</span></p>
+   <p class="tech">Unity, C#</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://fuzz-mihi.itch.io/castle-rumble">itch.io</a><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Castle-Rumble">GitHub</a></div>
+  </article>
+  <article id="shooter">
+   <h3>Multiplayer Shooter</h3>
+   <p><span data-l="hr">Pucačina iz 65-satnog tečaja: mrežna arhitektura, sustav oružja, replikacija varijabli, animacije i sučelje.</span><span data-l="en">A shooter from a 65-hour course: network architecture, weapon systems, variable replication, animation and UI.</span></p>
+   <p class="tech">Unreal Engine 5, C++</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://ude.my/UC-497c0de9-0529-42c4-bfcd-e43bae6a7046"><span data-l="hr">Certifikat</span><span data-l="en">Certificate</span></a></div>
+  </article>
+  <article>
+   <h3>Lockin</h3>
+   <p><span data-l="hr">Blokira odabrane aplikacije nakon 40 minuta korištenja u 4 sata. Sučelje je u Flutteru, a blokiranje je nativno. Nastao je iz ranijeg App Blockera.</span><span data-l="en">Blocks chosen apps after 40 minutes of use within 4 hours. The interface is Flutter, the blocking is native. It grew out of my earlier App Blocker.</span></p>
+   <p class="tech">Flutter, Kotlin, Android</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Lockin">Lockin</a><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/App-Blocker">App Blocker</a></div>
+  </article>
+  <article id="openas">
+   <h3>OpenAs</h3>
+   <p><span data-l="hr">Windows program koji vlastite ekstenzije povezuje sa stvarnim vrstama datoteka. Radi bez administratorskih prava i odbija opasne ekstenzije.</span><span data-l="en">A Windows program that maps custom extensions to real file types. It needs no administrator rights and refuses dangerous extensions.</span></p>
+   <p class="tech">C#, .NET 8, WPF</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/OpenAs">GitHub</a></div>
+  </article>
+  <article id="gitsound">
+   <h3>Git Sound</h3>
+   <p><span data-l="hr">Pusti zvuk na računalu kad netko pusha, označi zvjezdicom ili forka repozitorij. Sam postavlja webhookove i podržava vlastitu glazbu.</span><span data-l="en">Plays a sound on your PC when someone pushes to, stars or forks a repository. It sets up its own webhooks and takes your own music.</span></p>
+   <p class="tech">Python, GitHub webhooks</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/GitSound">GitHub</a></div>
+  </article>
+  <article id="f1">
+   <h3>F1 Racing</h3>
+   <p><span data-l="hr">Maturalni rad: utrka s novčićima, trgovinom boja i spremanjem rezultata. Kasnije prerađen i za web.</span><span data-l="en">My graduation project: a race with coins, a colour shop and saved scores. Later rebuilt for the web.</span></p>
+   <p class="tech">Kotlin, Firebase, PHP, MySQL</p>
+   <div class="links"><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Android-app-F1">Android</a><a target="_blank" rel="noopener" href="https://github.com/Luksaaa/Web-Project-F1">Web</a></div>
+   <div class="strip"><img class="gray" src="assets/f1.webp" alt="" width="372" height="961"></div>
+  </article>
+ </div>
+</section>
+
+<section class="skills">
+ <h2><span data-l="hr">Vještine</span><span data-l="en">Skills</span></h2>
+ <div><h3><span data-l="hr">Programiranje</span><span data-l="en">Programming</span></h3><ul><li>C, C++, C#</li><li>Kotlin</li><li>Dart, Flutter</li><li>Python</li></ul></div>
+ <div><h3><span data-l="hr">Web i baze</span><span data-l="en">Web and databases</span></h3><ul><li>HTML, CSS</li><li>JavaScript</li><li>SQL, SQL Server</li><li>Firebase</li></ul></div>
+ <div><h3><span data-l="hr">Igre i 3D</span><span data-l="en">Games and 3D</span></h3><ul><li>Unreal Engine 5</li><li><span data-l="hr">Blueprints (osnove)</span><span data-l="en">Blueprints (basic)</span></li><li>Blender</li></ul></div>
+ <div><h3><span data-l="hr">Alati</span><span data-l="en">Tools</span></h3><ul><li>GitHub</li><li><span data-l="hr">AI alati</span><span data-l="en">AI tools</span></li><li>Premiere Pro</li><li><span data-l="hr">After Effects (osnove)</span><span data-l="en">After Effects (basic)</span></li></ul></div>
+</section>
+
+<section id="iskustvo">
+ <h2><span data-l="hr">Iskustvo</span><span data-l="en">Experience</span></h2>
+ <ul class="rows">
+  <li><b><span data-l="hr">Video montaža</span><span data-l="en">Video editing</span></b><p><span data-l="hr">Kratki video sadržaj: efekti, prijelazi, titlovi, korekcija boje, jednostavne animacije i grafika.</span><span data-l="en">Short-form video: effects, transitions, subtitles, colour correction, simple animation and graphics.</span></p></li>
+  <li><b><span data-l="hr">Keramičar / pomoćni keramičar</span><span data-l="en">Tile setter / assistant</span><small><span data-l="hr">Stunja, keramičarski obrt</span><span data-l="en">Stunja, tile-setting trade</span></small></b><p><span data-l="hr">Priprema podloga, mjerenje i rezanje materijala te precizni završni radovi.</span><span data-l="en">Surface preparation, measuring and cutting materials, and precise finishing work.</span></p></li>
+  <li><b><span data-l="hr">Proizvodnja i obrada gume</span><span data-l="en">Rubber production</span><small>Lukšić-Gumoproizvod d.o.o.</small></b><p><span data-l="hr">Izrada industrijskih brtvi, ručna i strojna obrada gumenih elemenata.</span><span data-l="en">Industrial seals, with manual and machine finishing of moulded rubber parts.</span></p></li>
+  <li><b><span data-l="hr">Konobar</span><span data-l="en">Waiter</span><small>Bistro & Pizzeria Ultima, G.O.A.T. Pub</small></b><p><span data-l="hr">Rad s gostima, narudžbe, naplata i komunikacija s kuhinjom.</span><span data-l="en">Guest service, orders, payments and communication with the kitchen.</span></p></li>
+ </ul>
+ <h2><span data-l="hr">Obrazovanje</span><span data-l="en">Education</span></h2>
+ <ul class="rows">
+  <li><b><span data-l="hr">Tehničar za računalstvo</span><span data-l="en">Computer technician</span></b><p><span data-l="hr">Poštanska i telekomunikacijska škola Zagreb, četverogodišnji program.</span><span data-l="en">Postal and Telecommunications School Zagreb, four-year programme.</span></p></li>
+  <li><b>Erasmus+</b><p><span data-l="hr">Rad u međunarodnom timu i praksa na engleskom jeziku, 2022.</span><span data-l="en">Work in an international team and practice in English, 2022.</span></p></li>
+  <li><b>Unreal Engine 5 C++ Multiplayer Shooter</b><p><span data-l="hr">Udemy, 65 sati, prosinac 2024.</span><span data-l="en">Udemy, 65 hours, December 2024.</span> <a target="_blank" rel="noopener" href="https://ude.my/UC-497c0de9-0529-42c4-bfcd-e43bae6a7046"><span data-l="hr">Pogledaj certifikat</span><span data-l="en">View certificate</span></a></p></li>
+  <li><b>TestMu Conference 2026</b><p><span data-l="hr">Virtualni sudionik konferencije o testiranju i agentskom inženjerstvu, kolovoz 2026.</span><span data-l="en">Virtual attendee at a conference on testing and agentic engineering, August 2026.</span></p></li>
+ </ul>
+</section>
+
+<section class="ref"><figure>
+ <blockquote><span data-l="hr">„Predana je osoba koja zadatke obavlja s velikim entuzijazmom. Pokazao je inicijativu i sposobnost timskog rada.”</span><span data-l="en">“He is a committed person, showing a high degree of enthusiasm in performing the assignments given. […] he demonstrated both initiative and team working skills.”</span></blockquote>
+ <figcaption><span data-l="hr">Ivan Mihaljević, mag. ing. comp., Fakultet organizacije i informatike, bivši nastavnik i kolega na projektu Castle Rumble. Iz pisma preporuke od 30. lipnja 2023., sažeto i prevedeno s engleskog.</span><span data-l="en">Ivan Mihaljević, mag. ing. comp., Faculty of Organization and Informatics, former teacher and colleague on Castle Rumble. From a letter of recommendation, 30 June 2023.</span></figcaption>
+</figure></section>
+</main>
+
+<footer class="contact" id="kontakt">
+ <h2><span data-l="hr">Javi mi se</span><span data-l="en">Get in touch</span></h2>
+ <p class="ask"><span data-l="hr">Zanima te suradnja ili moj CV? Pošalji mi poruku.</span><span data-l="en">Interested in working together or in my CV? Send me a message.</span></p>
+ <a class="mail" href="mailto:luksa.raw@gmail.com">luksa.raw@gmail.com</a>
+ <div class="row">
+  <a target="_blank" rel="noopener" class="btn" href="https://github.com/Luksaaa">GitHub</a>
+  <a target="_blank" rel="noopener" class="btn" href="https://www.linkedin.com/in/luka-luksic">LinkedIn</a>
+  <a target="_blank" rel="noopener" class="btn" href="https://play.google.com/store/apps/developer?id=Luksa">Google Play</a>
+  <a class="btn" data-l="hr" href="mailto:luksa.raw@gmail.com?subject=Upit%20za%20CV">Zatraži CV</a>
+  <a class="btn" data-l="en" href="mailto:luksa.raw@gmail.com?subject=CV%20request">Request my CV</a>
+ </div>
+ <p>© 2026 Luka Lukšić. <span data-l="hr">Sva prava pridržana.</span><span data-l="en">All rights reserved.</span></p>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s), root=document.documentElement;
+
+// Ime: slova rastegnuta na svoja polja i ispunjena obrnutom tkaninom, poravnatom s pozadinom
+const hero=$('.hero'),words=[...document.querySelectorAll('#ime text')],boxes=[...document.querySelectorAll('.w')];
+const fit=()=>{
+  const c=document.createElement('canvas').getContext('2d'),o=hero.getBoundingClientRect();c.font='1000px League, Impact, sans-serif';
+  const cap=c.measureText('L').actualBoundingBoxAscent/10;
+  $('.ink image').setAttribute('preserveAspectRatio',(matchMedia('(max-width:820px)').matches?'xMax':'xMid')+'YMid slice');
+  words.forEach((t,i)=>{
+    const m=c.measureText(t.textContent),l=m.actualBoundingBoxLeft/10,w=l+m.actualBoundingBoxRight/10,b=boxes[i].getBoundingClientRect();
+    t.setAttribute('transform',`translate(${b.left-o.left} ${b.bottom-o.top}) scale(${b.width/w} ${b.height/cap}) translate(${l} 0)`);
+  });
+};
+const sizes=new ResizeObserver(fit);sizes.observe(hero);
+Promise.all([document.fonts.load('100px League','LUKA'),document.fonts.load('100px League','ŠĆ')]).then(fit,fit);
+
+// Pikado
+const order=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5];
+const rings=[[16,92,1],[92,112,3],[112,148,1],[148,170,2]];
+const pt=(r,d)=>{const a=(d-90)*Math.PI/180;return `${(r*Math.cos(a)).toFixed(2)} ${(r*Math.sin(a)).toFixed(2)}`};
+let svg='<circle r="194" fill="#0a0a0a"/>';
+order.forEach((n,i)=>{
+  const a=i*18-9,b=a+18;
+  rings.forEach(([r1,r2,m])=>{
+    const dark=(i%2===0)===(m===1);
+    svg+=`<path class="seg" fill="${dark?'#0a0a0a':'#d9d9d7'}" stroke="#0a0a0a" stroke-width="1.5" d="M${pt(r1,a)}A${r1} ${r1} 0 0 1 ${pt(r1,b)}L${pt(r2,b)}A${r2} ${r2} 0 0 0 ${pt(r2,a)}Z"/>`;
+  });
+  const [x,y]=pt(182,i*18).split(' ');
+  svg+=`<text x="${x}" y="${y}" fill="#d9d9d7" text-anchor="middle" dominant-baseline="central" style="font:700 15px Archivo,Arial">${n}</text>`;
+});
+svg+='<circle class="seg" r="16" fill="#d9d9d7" stroke="#0a0a0a" stroke-width="1.5"/><circle r="7.5" fill="#0a0a0a"/><g id="hits"></g>';
+const board=$('#board');board.innerHTML=svg;
+
+const T={
+  hr:{start:'Klikni ploču ili baci nasumično.',miss:'Promašaj.',bust:'Previše! Izlazi se duplim poljem.',win:'Izašao si! Nova igra počinje od 501.',hit:(l,p)=>`${l}, ${p} bodova.`},
+  en:{start:'Click the board or throw at random.',miss:'Missed.',bust:'Bust! You finish on a double.',win:'Checked out! A new game starts at 501.',hit:(l,p)=>`${l}, ${p} points.`}
+};
+let left=501,last=['start'];
+const show=()=>{const m=T[root.lang][last[0]];$('#say').textContent=typeof m==='function'?m(last[1],last[2]):m;$('#left').textContent=left};
+const score=(x,y)=>{
+  const r=Math.hypot(x,y);
+  if(r>170)return [0,0,''];
+  if(r<=7.5)return [50,2,'Bull'];
+  if(r<=16)return [25,1,'25'];
+  const deg=(Math.atan2(y,x)*180/Math.PI+90+360+9)%360,n=order[Math.floor(deg/18)],m=rings.find(q=>r<=q[1])[2];
+  return [n*m,m,['','','D','T'][m]+n];
+};
+const dart=(x,y)=>{
+  const [p,m,label]=score(x,y),hits=$('#hits'),rest=left-p;
+  if(hits.children.length>=3)hits.replaceChildren();
+  const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  for(const [k,v] of Object.entries({cx:x,cy:y,r:7,fill:'#fff',stroke:'#0a0a0a','stroke-width':3,'pointer-events':'none'}))c.setAttribute(k,v);
+  hits.append(c);
+  if(!p)last=['miss'];
+  else if(rest===0&&m===2){last=['win'];left=501}
+  else if(rest<2)last=['bust'];
+  else{left=rest;last=['hit',label,p]}
+  show();
+};
+board.addEventListener('click',e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(board.getScreenCTM().inverse());dart(p.x,p.y)});
+$('#throw').addEventListener('click',()=>{const a=Math.random()*2*Math.PI,r=175*Math.sqrt(Math.random());dart(r*Math.cos(a),r*Math.sin(a))});
+
+// Jezik
+const lang=l=>{root.lang=l;for(const k of ['hr','en'])$('#'+k).setAttribute('aria-pressed',k===l);show()};
+const pick=l=>{lang(l);try{localStorage.setItem('lang',l)}catch{}}; // pamti se tek kad posjetitelj sam odabere jezik
+$('#hr').onclick=()=>pick('hr');$('#en').onclick=()=>pick('en');
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+lang(saved==='en'?'en':'hr');
+}
+</script>
+</body>
+</html>
